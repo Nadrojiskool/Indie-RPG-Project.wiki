@@ -1,3 +1,6 @@
+Space - Gather (In Front of Player)
+  + Use on building to enter
+
 I - Inventory & ID Card
   + RMB Flip Card
 
